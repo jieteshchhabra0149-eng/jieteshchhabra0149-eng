@@ -12,7 +12,7 @@ AI-assisted, reproducible time-series forecasting benchmark using 420,768 hourly
 
 **[NexusChat](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application)** · Java 21 · Spring Boot · WebSockets
 
-A real-time chat prototype with multiple rooms, typing indicators and in-memory message history. Start with the README for the architecture and links to the core code.
+A real-time chat prototype with multiple rooms, typing indicators and in-memory message history. AI-assisted fixes for Maven reproducibility, WebSocket message delivery and independent room membership are now merged; [the main-branch Java CI passed](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application/actions/runs/51795913624). Further history and room-switch improvements remain review branches.
 
 **[Optical Digits Robust MLP](https://huggingface.co/jietesh/optical-digits-robust-mlp)** · PyTorch · model evaluation
 
