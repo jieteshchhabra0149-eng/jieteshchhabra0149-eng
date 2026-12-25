@@ -14,6 +14,14 @@ AI-assisted, reproducible time-series forecasting benchmark using 420,768 hourly
 
 A real-time chat prototype with multiple rooms, typing indicators and in-memory message history. Start with the README for the architecture and links to the core code.
 
+**[Optical Digits Robust MLP](https://huggingface.co/jietesh/optical-digits-robust-mlp)** · PyTorch · model evaluation
+
+AI-assisted model release for 8×8 optical digit feature vectors, with a documented clean evaluation and simulated input-corruption benchmark. Intended as a reproducible learning project, not a general handwriting-recognition service.
+
+**[AIBE Operations Showcase](https://aibe-operations-showcase.leanoak18.chatgpt.site/)** · data automation · browser demo
+
+An AI-assisted, interactive demonstration of CSV quality checks and reporting using fictional local data. The showcase is separate from private operational systems and does not collect payments or customer data.
+
 ## Currently exploring
 
 - Data analysis and statistical modeling with Python and SQL
