@@ -1,28 +1,33 @@
 # Jietesh Chhabra
 
-**AI & Machine Learning Engineering student | Python, SQL & Java**
+**AI & Machine Learning Engineering student at B.M.S. College of Engineering · 2028**
 
-I study AI and Machine Learning at B.M.S. College of Engineering. I'm interested in turning messy data into useful analyses and building applications people can try.
+Python • SQL • machine learning • deep learning • Java
 
-## Featured projects
+I'm exploring reproducible machine learning, trustworthy evaluation, and software engineering. The projects below are AI-assisted learning and portfolio work; each links to its implementation and documented limitations.
 
-**[AirCast ML](https://github.com/jieteshchhabra0149-eng/aircast-ml)** · Python · PyTorch · scikit-learn
+## Machine learning projects
 
-AI-assisted, reproducible time-series forecasting benchmark using 420,768 hourly air-quality readings from 12 sites. Compares naive baselines, ridge/gradient boosting, GRU-attention and a patch Transformer with chronological train/validation/test splits and uncertainty calibration. Includes recorded results and 13 passing local tests.
+| Project | What it explores | Recorded evaluation |
+| --- | --- | --- |
+| [AirCast ML](https://github.com/jieteshchhabra0149-eng/aircast-ml) | PM2.5 time-series forecasting across 12 Beijing monitoring sites: baselines, gradient boosting, GRU-attention and a compact Transformer | 24-hour gradient-boosting MAE 10.4% lower than persistence on the chronological test set; [main CI](https://github.com/jieteshchhabra0149-eng/aircast-ml/actions/runs/51732141122) |
+| [BeanMask ML](https://github.com/jieteshchhabra0149-eng/beanmask-ml) | Robust tabular classification with simulated missing features | 88.37% vs 61.01% accuracy at 50% simulated missingness; [14 tests](https://github.com/jieteshchhabra0149-eng/beanmask-ml/actions/runs/51966562363) |
+| [SMS Shield ML](https://github.com/jieteshchhabra0149-eng/sms-shield-ml) | Spam classification with disjoint template groups and word/character features | Test macro-F1 0.9414 vs 0.9255 for the word-only model; [23 tests](https://github.com/jieteshchhabra0149-eng/sms-shield-ml/actions/runs/51966331502) |
+| [SensorSentry ML](https://github.com/jieteshchhabra0149-eng/sensorsentry-ml) | Chronological anomaly-detection experiment with synthetic sensor faults | Gradient boosting AP 0.410 vs 0.333, but worse thresholded F1 and more false alarms; [15 tests](https://github.com/jieteshchhabra0149-eng/sensorsentry-ml/actions/runs/51966768199) |
 
-**[NexusChat](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application)** · Java 21 · Spring Boot · WebSockets
+These are documented benchmarks, not field-validated products. Simulated missing values and faults are labeled as such.
 
-A real-time chat prototype with multiple rooms, typing indicators and in-memory message history. AI-assisted fixes for Maven reproducibility, WebSocket message delivery and independent room membership are now merged; [the main-branch Java CI passed](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application/actions/runs/51795913624). Further history and room-switch improvements remain review branches.
+## Applications and demos
 
-**[Optical Digits Robust MLP](https://huggingface.co/jietesh/optical-digits-robust-mlp)** · PyTorch · model evaluation
+- **[NexusChat](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application)** — Java 21, Spring Boot and WebSockets. Multiple chat rooms, typing indicators and in-memory history; [main-branch Java CI passed](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application/actions/runs/51795913624). Further improvements are on review branches.
+- **[Optical Digits Robust MLP](https://huggingface.co/jietesh/optical-digits-robust-mlp)** — reproducible classification of 8×8 optical digit feature vectors; 97.22% clean evaluation and 91.42% under simulated combined corruption. Not a raw-camera OCR service.
+- **[AIBE Operations Showcase](https://aibe-operations-showcase.leanoak18.chatgpt.site/)** — interactive CSV quality auditing with fictional data; no customer data or payment collection.
 
-AI-assisted model release for 8×8 optical digit feature vectors, with a documented clean evaluation and simulated input-corruption benchmark. Intended as a reproducible learning project, not a general handwriting-recognition service.
+## Currently learning
 
-**[AIBE Operations Showcase](https://aibe-operations-showcase.leanoak18.chatgpt.site/)** · data automation · browser demo
+- Statistical modeling and leakage-safe evaluation
+- Reliable Python ML pipelines, tests and documentation
+- Real-time Java applications and concurrency
+- Scientific Python and open-source contribution practices
 
-An AI-assisted, interactive demonstration of CSV quality checks and reporting using fictional local data. The showcase is separate from private operational systems and does not collect payments or customer data.
-
-## Currently exploring
-
-- Data analysis and statistical modeling with Python and SQL
-- Real-time applications and concurrency in Java
+[LinkedIn](https://www.linkedin.com/in/jietesh-chhabra-7441b6396/) · [Hugging Face](https://huggingface.co/jietesh)
