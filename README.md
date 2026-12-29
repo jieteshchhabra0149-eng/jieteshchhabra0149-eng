@@ -14,7 +14,6 @@ I'm exploring reproducible machine learning, trustworthy evaluation, and softwar
 | [BeanMask ML](https://github.com/jieteshchhabra0149-eng/beanmask-ml) | Robust tabular classification with simulated missing features | 88.37% vs 61.01% accuracy at 50% simulated missingness; [14 tests](https://github.com/jieteshchhabra0149-eng/beanmask-ml/actions/runs/51966562363) |
 | [SMS Shield ML](https://github.com/jieteshchhabra0149-eng/sms-shield-ml) | Spam classification with disjoint template groups and word/character features | Test macro-F1 0.9414 vs 0.9255 for the word-only model; [23 tests](https://github.com/jieteshchhabra0149-eng/sms-shield-ml/actions/runs/51966331502) |
 | [SensorSentry ML](https://github.com/jieteshchhabra0149-eng/sensorsentry-ml) | Chronological anomaly-detection experiment with synthetic sensor faults | Gradient boosting AP 0.410 vs 0.333, but worse thresholded F1 and more false alarms; [15 tests](https://github.com/jieteshchhabra0149-eng/sensorsentry-ml/actions/runs/51966768199) |
-
 | [Model Reliability Lab](https://github.com/jieteshchhabra0149-eng/model-reliability-lab) | Drift, threshold, calibration and abstention diagnostics on 900 fictional records | [23 passing tests and byte-identical reproduction](https://github.com/jieteshchhabra0149-eng/model-reliability-lab/actions/runs/52043686667); educational synthetic example, not field validation |
 
 These are documented benchmarks, not field-validated products. Simulated missing values and faults are labeled as such.
@@ -22,7 +21,7 @@ These are documented benchmarks, not field-validated products. Simulated missing
 ## Applications and demos
 
 - **[NexusChat](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application)** — Java 21, Spring Boot and WebSockets. Multiple chat rooms, typing indicators and in-memory history; [main-branch Java CI passed](https://github.com/jieteshchhabra0149-eng/multi-threaded-java-chat-application/actions/runs/51795913624). Further improvements are on review branches.
-- **[Optical Digits Robust MLP](https://huggingface.co/jietesh/optical-digits-robust-mlp)** — reproducible classification of 8×8 optical digit feature vectors; 97.22% clean evaluation and 91.42% under simulated combined corruption. Not a raw-camera OCR service. [Try the interactive browser demo](https://huggingface.co/spaces/jietesh/optical-digits-interactive) — draw a normalized bitmap, inspect the occupancy map, and classify locally on your device.
+- **[Optical Digits Robust MLP](https://huggingface.co/jietesh/optical-digits-robust-mlp)** — reproducible classification of 8×8 optical digit feature vectors; 97.22% clean evaluation and 91.42% under simulated combined corruption. Not a raw-camera OCR service. [Try the interactive browser demo](https://huggingface.co/spaces/jietesh/optical-digits-interactive) — draw a normalized bitmap, inspect the occupancy map, and classify locally on your device. [See the one-cell shift failure demonstration](https://www.youtube.com/watch?v=fyOYDjLj4Ao): an illustrative synthetic digit changes its prediction from 3 to 5; a high model score is not a reliability guarantee.
 - **[AIBE Operations Showcase](https://aibe-operations-showcase.leanoak18.chatgpt.site/)** — interactive CSV quality auditing with fictional data; no customer data or payment collection.
 
 ## Currently learning
